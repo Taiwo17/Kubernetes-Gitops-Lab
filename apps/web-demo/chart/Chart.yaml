@@ -1,0 +1,6 @@
+apiVersion: v2
+name: web-demo
+description:  A small Nginx application deployed through Argo CD
+type: application
+version: 0.1.0
+appVersion: "1.27"
